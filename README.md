@@ -4,6 +4,10 @@
 
 **[Скачать установщик для Windows](https://github.com/pe4enka2385/alt-switch/releases/latest/download/ALT-Switch-Setup.exe)** · [Все версии](https://github.com/pe4enka2385/alt-switch/releases)
 
+## Как выглядит ALT Switch
+
+![Окно ALT Switch с темой «Тёмная» и активным профилем ALT11](docs/alt-switch.webp)
+
 ## Установка
 
 1. Запусти `ALT-Switch-Setup.exe`. После установки появится ярлык **ALT Switch** на рабочем столе.

@@ -6,7 +6,13 @@
 
 ## Как выглядит ALT Switch
 
-![Окно ALT Switch с темой «Тёмная» и активным профилем ALT11](docs/alt-switch.webp)
+### Профили ALT
+
+![ALT Switch 0.6.0 с активным профилем ALT11](docs/alt-switch-profiles.webp)
+
+### Прокси Telegram
+
+![Раздел Telegram со статусом встроенного прокси и кнопкой подключения в Telegram Desktop](docs/alt-switch-telegram.webp)
 
 ## Установка
 
